@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Encuentra el equipo de protección personal que necesitas en EPP Industrial Tuluá." />
+  <title>Protección visual | EPP Industrial Tuluá</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Ir al contenido principal</a>
+
+  <!-- Header amarillo exacto al Figma -->
+  <header class="figma-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="EPP Industrial Tuluá - Inicio">
+        <img
+          src="https://eppindustrialtulua.com/wp-content/uploads/2022/02/cropped-EPP-LOGO-BLANCO-250x83.png"
+          alt="EPP Industrial Tuluá"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="brand-fallback" aria-hidden="true">
+          <span class="brand-fallback-badge">EPP</span>
+          <div class="brand-fallback-text">
+            <strong>Industrial Tuluá</strong>
+            <span>Tu seguridad en nuestras manos</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="index.html" class="nav-link">Inicio</a>
+          <a href="categorias.html" class="nav-link active" aria-current="page">
+            Explora el catálogo<br />de productos
+          </a>
+          <a href="contacto.html" class="nav-link">Contáctanos</a>
+        </nav>
+
+        <div class="header-socials" aria-label="Redes sociales">
+          <a href="https://wa.me/573175852934" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="WhatsApp">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+    <a href="index.html" class="nav-link">Categorías de productos</a>
+    <a href="categoria.html?cat=all" class="nav-link active" aria-current="page">Explora el catálogo de productos</a>
+    <a href="contacto.html" class="nav-link">Contáctanos</a>
+  </nav>
+
+  <main id="contenido-principal">
+    <!-- Pantalla Figma #3: Productos de la categoría -->
+    <section class="page-section">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="categorias.html">Categorías de productos</a>
+          <span aria-hidden="true">/</span>
+          <span id="categoryBreadcrumb" aria-current="page">Protección visual</span>
+        </nav>
+
+        <div class="page-title-block">
+          <h1 id="categoryTitle">Protección visual</h1>
+          <p>Encuentra el equipo que necesitas</p>
+        </div>
+
+        <!-- Controles UX: buscar, cambiar categoría y ordenar por precio -->
+        <div class="toolbar-row">
+          <div class="search-wrap">
+            <label for="catSearchInput" class="sr-only">Buscar producto en esta categoría</label>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="catSearchInput" class="search-input" placeholder="Buscar por nombre, marca o norma..." />
+          </div>
+
+          <div class="toolbar-right">
+            <span id="categoryCountLabel" style="font-size:0.84rem; color:var(--text-muted); font-weight:600;"></span>
+
+            <label for="categoryFilterSelect" class="sr-only">Cambiar categoría</label>
+            <select id="categoryFilterSelect" class="toolbar-select"></select>
+
+            <label for="catSortSelect" class="sr-only">Ordenar por precio</label>
+            <select id="catSortSelect" class="toolbar-select">
+              <option value="featured">Orden: Destacados</option>
+              <option value="price-asc">Precio: Menor a mayor</option>
+              <option value="price-desc">Precio: Mayor a menor</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="figma-grid-3" id="categoryProductsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://eppindustrialtulua.com/wp-content/uploads/2022/02/EPP-LOGO-AMARILLO-300x104.png" alt="EPP Industrial Tuluá" onerror="this.style.display='none'" />
+          <p>Somos distribuidor autorizado para todo el territorio colombiano. Elementos de Protección Personal certificados.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Categorías de productos</a></li>
+            <li><a href="categoria.html?cat=visual">Protección visual</a></li>
+            <li><a href="categoria.html?cat=craneal">Protección craneal</a></li>
+            <li><a href="contacto.html">Contáctanos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul class="footer-links">
+            <li>Cra. 27 A No. 34-18, Barrio Av. Cali - Tuluá, Valle</li>
+            <li><a href="mailto:eppindustrialtulua@gmail.com">eppindustrialtulua@gmail.com</a></li>
+            <li><a href="tel:+573175852934">+57 317 585 2934</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright © 2026 EPP Industrial Tuluá</span>
+        <span>Tu seguridad en nuestras manos</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
